@@ -5,7 +5,7 @@
     "kind": "source",
     "sourcePath": "plugins/terminal",
     "artifact": {
-      "url": "https://github.com/mbianchidev/denote/releases/download/v0.13.0/denote.terminal-0.1.0.tgz",
+      "url": "https://github.com/denote-io/denote/releases/download/v0.13.0/denote.terminal-0.1.0.tgz",
       "sha256": "498fd7e8ecef23cba06ea53a1e0fa614b745cb55c0a1762bab27e725470878cb",
       "sizeBytes": 16956
     }
@@ -16,7 +16,7 @@
     "kind": "source",
     "sourcePath": "plugins/terminal",
     "artifact": {
-      "url": "https://github.com/mbianchidev/denote/releases/download/v1.0.0-rc.1/denote.terminal-0.1.1.tgz",
+      "url": "https://github.com/denote-io/denote/releases/download/v1.0.0-rc.1/denote.terminal-0.1.1.tgz",
       "sha256": "c60b1d2c871727c602f47ced75a3e19fa4e2bdc70126a5dce735e760ce63bd0a",
       "sizeBytes": 16964
     }
